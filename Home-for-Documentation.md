@@ -1,0 +1,5 @@
+This is a collection of important documents for the planetary atmospheres team at Leicester, curated as a Wiki page.  New information will be added when available.
+
+**List of Pages:**
+
+[Subaru COMICS Imaging Reduction](https://github.com/leighfletcher/documentation/wiki/COMICS-Imaging-Reduction)
