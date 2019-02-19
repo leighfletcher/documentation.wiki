@@ -1,5 +1,13 @@
 **COMICS Imaging Reduction**
 
+There are two key differences for COMICS image reduction compared to standard processes (e.g., MIRSI):
+
+1. Flat fields are taken by coadding lots of B-frames (sky only) at the local airmass, AFTER you take them and remove the low-level variability over the frame using a Gaussian smoothing function with a FWHM that we suggest should be around 10 pixels.
+
+1. Dark-frame contributions are removed by subtracting the radiances of the darks that are taken at the end of the night.  You just have to match the detailed integration time with the observation.   For Jupiter or Saturn, the dark counts are virtually negligible.   Less so for Uranus or Neptune.
+
+
+
 The COMICS imaging data comes in a slightly different format to that of MIRSI or VISIR, and so some modifications are required in the processing stages.  The images are contained in COMA*.gz files, which contain multiple exposures of both the target (A frame) and sky (B frame).   The B-frames must be separated out and used to create a flat.
 
 **1.  Pre-processing:**
