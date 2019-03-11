@@ -3,3 +3,4 @@ This is a collection of important documents for the planetary atmospheres team a
 **List of Pages:**
 
 [Subaru COMICS Imaging Reduction](https://github.com/leighfletcher/documentation/wiki/COMICS-Imaging-Reduction)
+[NEMESIS4Newbies - Overview of the NEMESIS Retrieval Code](https://github.com/leighfletcher/documentation/blob/master/NEMESIS4Newbies.pdf)
