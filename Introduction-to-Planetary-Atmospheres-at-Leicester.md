@@ -22,9 +22,11 @@ A key rule:  please do not make changes to any files on `/data/nemesis` unless g
 ## Using BASH:
 * I recommend you use BASH as the main shell.  This means having a file in your home directory (/home/u/username/) called `.bashrc`.  The ‘dot’ in front of the file name means its hidden.  The basic contents of `.bashrc` are found [here](http://www2.le.ac.uk/offices/itservices/ithelp/services/hpc/faq/set-up-my-account-so-the-modules-i-always-need-are-loaded-automatically): 
 * I recommend you copy the following files to your homespace as follows:
-**`cp /data/nemesis/startup/bash_profile_fletcher ~/.bash_profile`
-**`cp /data/nemesis/startup/bashrc_fletcher ~/.bashrc`
-**`cp /data/nemesis/startup/flexlmrc ~/.flexlmrc
+
+ * `cp /data/nemesis/startup/bash_profile_fletcher ~/.bash_profile`
+ * `cp /data/nemesis/startup/bashrc_fletcher ~/.bashrc`
+ * `cp /data/nemesis/startup/flexlmrc ~/.flexlmrc`
+
 * You can then edit the .bashrc file as you see fit.  This lets you load commonly-used software (e.g. module load idl), set up the PATH variable (which tells the system where to look for particular software files), and set up aliases (i.e., instead of typing out a command in full, you can alias the letter ‘m’ to the ‘more’ command to read the contents of a text file).
  
 ## Text Editors:
@@ -36,9 +38,13 @@ You should be able to open IDL from the command line by typing ‘idl’.  You d
 …where ‘test’ is the code name.  Type IDL introduction into Google for hundreds of examples of beginners tutorials to get you started.
  
 The following entries are required in your .bashrc file to get started (and the .flexlmrc is in place):
+
 `module load  idl`
+
 `export LM_LICENCE_FILE=1705@license.rcs.le.ac.uk`
+
 `export IDL_PATH=$IDL_DIR/lib`
+
 `export IDL_PATH=$IDL_PATH:+/data/nemesis/idl`
  
 If these are in place but you still have problems starting IDL, talk to any group member or to Nigel Wade about getting your license up and running.
@@ -46,11 +52,14 @@ If these are in place but you still have problems starting IDL, talk to any grou
 Note that the group is slowly and painfully adapting to use PYTHON, which is free and requires no complicated licenses.  However there are thousands of ‘heritage codes’ in IDL that may not work under python, which may cause headaches when debugging.  If you’d prefer to use Python for this work, please go ahead but be aware that support from the rest of the team will be rather limited.
 
 A repository of useful IDL codes can be found here:
+
 `/data/nemesis/idl`
+
 Please do not modify the contents of these directories - if you need to change anything, then copy them to your system before making modifications.
  
 ## Interactive Sessions
 * Do not run large software sessions on the login nodes (such as large IDL jobs or NEMESIS).  For these, you should set up interactive sessions, which means you’re reserving space on one compute node for a set period of time, allocating a set amount of virtual memory.  In the .bashrc file there are two types of sessions defined:
+
 * `alias qint='qsub -I -X -l walltime=04:00:00 -l pvmem=1gb -l nodes=1:ppn=1'`
 * `alias bigqint='qsub -I -X -l walltime=24:00:00 -l pvmem=4gb -l nodes=1:ppn=1'`
 * So just type qint or bigqint at the command line and wait for the session to open up, from which you can then use it as a normal Linux machine.
@@ -60,11 +69,16 @@ Please do not modify the contents of these directories - if you need to change a
 We each have our own homespace (`/home/l/lnf2` is mine) and a shared filespace for the project (`/data/nemesis/`). 
 * Do not store anything important in your homespace as it will not be backed up.
 * Do not change any files in `/data/nemesis/` unless they are within your own personal file storage.  That’s particularly true of:
-** `/data/nemesis/GBdata` – all our ground-based data archives
-** `/data/nemesis/lnf2` – My project directories.
-** `/data/nemesis/idl` – IDL codes for use by the whole group.
-** `/data/nemesis/radtrancode` – Source code for NEMESIS and Radtrans
-** `/data/nemesis/specdata` – Sources of spectral line data
+
+ * `/data/nemesis/GBdata` – all our ground-based data archives
+
+ * `/data/nemesis/lnf2` – My project directories.
+
+ * `/data/nemesis/idl` – IDL codes for use by the whole group.
+
+ * `/data/nemesis/radtrancode` – Source code for NEMESIS and Radtrans
+
+ * `/data/nemesis/specdata` – Sources of spectral line data
 
 The best course of action is to set up your own directory `/data/nemesis/username/`, and organise your files within it, copying over directories (e.g. from GBdata) as necessary.  If you find that you don’t have permissions to access a particular directory, contact me.
  
@@ -72,13 +86,20 @@ The best course of action is to set up your own directory `/data/nemesis/usernam
 The Data Reduction Manager (DRM) is a widget-based IDL code that allows us to reduce planetary images.  Within this software package are tools to process raw data, assign latitudes/longitudes to the pixels in the image, create cylindrical and polar maps, and to absolutely calibrate the images (i.e., convert raw counts into planetary fluxes and brightness temperatures).  To ensure DRM is working on your system, check that the following parameters are defined in your *.bashrc file.
 
 `export DRMDIR='/data/nemesis/drm'`
+
 `export IDL_PATH=$IDL_PATH:+$DRMDIR/current/`
+
 `export IDL_PATH=$IDL_PATH:+$DRMDIR/programs/`
+
 `export IDL_PATH=$IDL_PATH:+$DRMDIR/lib/ `
 
+
 `export PATH=$PATH:$DRMDIR/bin`
+
 `export PATH=$PATH:$DRMDIR/current`
+
 `export DRM_PATH=$DRMDIR/current/`
+
 `export DRM_DATA_PATH=$DRMDIR/data/`
 
 
