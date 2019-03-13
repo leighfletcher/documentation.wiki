@@ -46,6 +46,8 @@ When we coadd lots of files, the new filename includes the number of start file 
 
 # Viewing Images for the first time:
 
+![](https://github.com/leighfletcher/documentation/blob/master/drm_filewindow.png)
+
 Start IDL by typing 'idl' on the command line.
 Start DRM by typing @drm_new at the idl prompt.
 Select a color table to see nicer images:  Options -> Load color table -> Select a color table -> Done.
@@ -98,6 +100,8 @@ Once all images have been coadded, a fourier filter can be applied to smooth the
 
 # Geometrical Fitting:
 
+![](https://github.com/leighfletcher/documentation/blob/master/drm_limbfit.png)
+
 To assign latitudes, longitudes and emission angles to the data, we must fit the planetary limb and store the resulting geometry values in the header.   This should be done irrespective of whether geometry was assigned during the coaddition stages.
 
 # Radiometry:
@@ -110,21 +114,20 @@ Additional Note:  The astronomical research community often uses these two terms
 
 Having successfully reduced the data, project the positive image into a cylindrical map ("cylmap") allowing for ease of visualisation and ready inter-comparison with other products.
 
-
+![](https://github.com/leighfletcher/documentation/blob/master/drm_cmap.png)
 
 # Absolute Calibration:
 
 The final step in the processing of ground-based astronomical images is the assignment of realistic radiance values, as if the data were measured by an ideal detector above the atmosphere. Incorporating telluric correction, such "absolute" calibration is accomplished by dividing the image by that of a nearby source (one of the so-called standard stars whose flux (F) has been determined absolutely) and multiplying by the standard's known radiance (L)
 
+![](https://github.com/leighfletcher/documentation/blob/master/drm_eq1.png)
 
 Instead of employing stars however, the absolute calibration employed here is accomplished by radiometrically scaling the data to values based on the zonally averaged radiances measured by Cassini/CIRS and/or Voyager/IRIS. For the respective datasets (i) and each spectral band (j), the in-band radiance (L_ij) may be calculated:
 
-
-
+![](https://github.com/leighfletcher/documentation/blob/master/drm_eq2.png)
 
 where L_ij is the zonally averaged radiances and f_j is the relative flux as a function of wavenumber, v. In this way, the measurements are converted into absolute radiance units [ergs/(s sr cm2 cm-1)], and may be readily used for inter-comparison. 
 
 NOTE: Telluric correction accounts for the variable absorption due to Earth's atmosphere. Although the atmospheric water content can change significantly with time, the frequency dependence is assumed to be conserved. This remains valid despite the oscillating attenuation, as constant scale factors cancel out in the normalisation accomplished to obtain the relative fluxes.
 
-
-
+![](https://github.com/leighfletcher/documentation/blob/master/drm_abscalib.png)
