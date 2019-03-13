@@ -56,7 +56,13 @@ The 'Tools' and 'Programs' menues at the top of the page will allow you to perfo
 To save any of your results, use Save -> All Selected gives you the option of adding a new prefix to explain the steps taken for each image.
 
 # Preprocessing
-An useful first step is to prepare the file headers with ancillary information necessary for many of the programs. For example, this would include information on the distance of the target and the plate scale of the imager as needed by the ‘Geometry’ program to fit limbs to the planetary disc. This is done by running the ‘Preprocessing’ program on the image fits files. 
+
+To facilitate convenient exchange of data between telescopes, professional astronomers typically use the Flexible image transport system, FITS, to store their data. A generic FITS file is composed of a header that describes the format of the contents and useful metadata, and the data itself. Preprocessing reads the input FITS files, groups them according to target and wavelength, re-calculates the LCM and airmass and stores these values within the header. For example, this would include information on the distance of the target and the plate scale of the imager as needed by the ‘Geometry’ program to fit limbs to the planetary disc. This is done by running the ‘Preprocessing’ program on the image fits files. 
+
+* Get the files, and select them all into the right-hand window.
+* Go to Programs > Preprocessing > Preprocess all selected....  and wait for it to complete.
+
+Note that to use the newly processed files, you'll need to "unget" the ones you already have, then reselect the files from the newly formed wavelength/target subdirectories.
 
 # Chopping, Nodding and ABAB Subtraction
 
