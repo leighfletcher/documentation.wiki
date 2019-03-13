@@ -1,4 +1,18 @@
+# Overview
+
 The Data Reduction Manager is a widget-based, graphical user interface to the Interactive Data Language (IDL) command line , specifically for the reduction of astronomical images. In its most basic form, DRM may also be used as a tool for FITS file management and image manipulation.  
+
+The principle of narrow-band radiometric imaging is that each filter senses a different gaseous opacity, allowing us to determine some combination of temperature, composition, and aerosol opacity at the altitude probed by the filter.  An example of the filter locations compared to Cassini-derived spectra of Jupiter and Saturn is given below:
+
+![](https://github.com/leighfletcher/documentation/blob/master/gasgiant_imaging.png)
+
+Here is an example of Jupiter images reduced using DRM:
+![](https://github.com/leighfletcher/documentation/blob/master/jupiter_imaging.png)
+
+...and Saturn images:
+![](https://github.com/leighfletcher/documentation/blob/master/saturn_imaging.png)
+
+# Introducing DRM
 
 Start DRM via 'idl drm_new' on the command line, or typing '@drm_new' from within IDL.
 
@@ -14,6 +28,7 @@ Steps include:
 7. Calibrating the radiance (by scaling to be the same as spacecraft data).
 8. Stacking multiple filtered images to define a 'pseudo-spectrum' for retrievals of temperature and composition.
 
+![](https://github.com/leighfletcher/documentation/blob/master/reduction_flow.png)
 
 DRM allows the user to go from raw astronomical images to fully calibrated cylindrical maps of the radiance from the planet.  Those radiance maps can then be used to derive atmospheric properties such as temperatures, clouds and gaseous composition of the planets.  Data reduction is the decoding of the raw data, the reduction in the original number of data elements and the formation of a calibrated image.
 
