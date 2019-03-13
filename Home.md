@@ -2,6 +2,8 @@ This is a collection of important documents for the planetary atmospheres team a
 
 **List of Pages:**
 
+[Introducing the Planetary Atmospheres Team at Leicester](https://github.com/leighfletcher/documentation/wiki/Introduction-to-Planetary-Atmospheres-at-Leicester)
+
 [Introduction to the Data Reduction Manager](https://github.com/leighfletcher/documentation/wiki/Introduction-to-the-Data-Reduction-Manager)
 
 [Books and Resources](https://github.com/leighfletcher/documentation/wiki/Books-and-Resources)
