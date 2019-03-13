@@ -19,29 +19,29 @@ DRM allows the user to go from raw astronomical images to fully calibrated cylin
 
 # Types of Files:
 
-FITS Images:  All images are stored in the Flexible Image Transport System (FITS) is a graphics format designed for the exchange of astronomical data.  Users must utilise other resources to read and display the stored data.   The common format facilitates the exchange of data between telescopes, professional astronomers, etc. A generic FITS file is composed of a header, which describes both the header and the format of the contents, and the data itself.
+* FITS Images:  All images are stored in the Flexible Image Transport System (FITS) is a graphics format designed for the exchange of astronomical data.  Users must utilise other resources to read and display the stored data.   The common format facilitates the exchange of data between telescopes, professional astronomers, etc. A generic FITS file is composed of a header, which describes both the header and the format of the contents, and the data itself.
 
-Working files (i.e. containing the target images):  wmYYMMDD_####.*.gz  These are the working files, #### indicated the file numbers, * indicates the chop/nod position (a,b,c,d,e...).
+* Working files (i.e. containing the target images):  wmYYMMDD_####.*.gz  These are the working files, #### indicated the file numbers, * indicates the chop/nod position (a,b,c,d,e...).
 
-Bad pixel mask:  badpixelmask.gz:  a map of the detector array with the corrupt pixels zeroed-out. Bad pixels are caused by random imperfections in the manufacturing process, damage to the detector, age or equally cosmic rays and saturation from a bright star. Although there are a number of ways these masks may be determined, bad pixels are most readily identified by dividing a short exposure of an evenly illuminated source by a long exposure.  The bad pixel mask should not change much over time, so you may use one from an adjacent date.
+* Bad pixel mask:  badpixelmask.gz:  a map of the detector array with the corrupt pixels zeroed-out. Bad pixels are caused by random imperfections in the manufacturing process, damage to the detector, age or equally cosmic rays and saturation from a bright star. Although there are a number of ways these masks may be determined, bad pixels are most readily identified by dividing a short exposure of an evenly illuminated source by a long exposure.  The bad pixel mask should not change much over time, so you may use one from an adjacent date.
 
-
-Flat-field images:  flat_17.2.gz:  images of the telescope dome, useful for determinging the variation in pixel sensitivity at each pixel over the whole image.  Although the flat fields are specific to a particular date, we do not have time to take them each time - search back through the directories and use the most recent.
+* Flat-field images:  flat_17.2.gz:  images of the telescope dome, useful for determinging the variation in pixel sensitivity at each pixel over the whole image.  Although the flat fields are specific to a particular date, we do not have time to take them each time - search back through the directories and use the most recent.
 
 
 In file names, you may see the following single letters:
-s means saturn, 
-j means jupiter.   
-followed by 'c' for coadd;
-'f' for filtered (sometimes more than once);
-'p' for PIXON inversion.
-'cmap' denotes a cylindrically mapped file.
-'mu' is a file containing the emission angles for a particular image.
-'cal_' prefix denotes an absolutely calibrated image, e.g. cal_scf######.cmap.gz / .gz /.mu.gz  
-'wd' means weighted-deconvolved (the equivalent of the non-negative first-stage of a PIXON inversion).
+* s means saturn, 
+* j means jupiter.   
+* followed by 'c' for coadd;
+* 'f' for filtered (sometimes more than once);
+* 'p' for PIXON inversion.
+* 'cmap' denotes a cylindrically mapped file.
+* 'mu' is a file containing the emission angles for a particular image.
+* 'cal_' prefix denotes an absolutely calibrated image, e.g. cal_scf######.cmap.gz / .gz /.mu.gz  
+* 'wd' means weighted-deconvolved (the equivalent of the non-negative first-stage of a PIXON inversion).
+
 When we coadd lots of files, the new filename includes the number of start file and the end file in the sequence, e.g. scfxxx-yyy.gz  where xxx was the first file, yyy was the second file.
 
-
+![](https://github.com/leighfletcher/documentation/blob/master/fig1.png)
 
 
 # Viewing Images for the first time:
