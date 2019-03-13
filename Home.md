@@ -6,6 +6,8 @@ This is a collection of important documents for the planetary atmospheres team a
 
 [Books and Resources](https://github.com/leighfletcher/documentation/wiki/Books-and-Resources)
 
+[IRTF SpeX Imaging Reduction](https://github.com/leighfletcher/documentation/wiki/DRM-Reduction-of-SpeX-Data)
+
 [Subaru COMICS Imaging Reduction](https://github.com/leighfletcher/documentation/wiki/COMICS-Imaging-Reduction)
 
 [NEMESIS4Newbies - Overview of the NEMESIS Retrieval Code](https://github.com/leighfletcher/documentation/blob/master/NEMESIS4Newbies.pdf)
