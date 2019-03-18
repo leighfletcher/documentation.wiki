@@ -6,10 +6,6 @@ This is a collection of important documents for the planetary atmospheres team a
 
 [Introduction to the Data Reduction Manager](https://github.com/leighfletcher/documentation/wiki/Introduction-to-the-Data-Reduction-Manager)
 
-[Installation of NEMESIS](https://github.com/leighfletcher/documentation/wiki/Installation-of-NEMESIS)
-
-[NEMESIS4Newbies - Overview of the NEMESIS Retrieval Code](https://github.com/leighfletcher/documentation/blob/master/NEMESIS4Newbies.pdf)
-
 [Books and Resources](https://github.com/leighfletcher/documentation/wiki/Books-and-Resources)
 
 # Data Reduction Resources
@@ -17,3 +13,10 @@ This is a collection of important documents for the planetary atmospheres team a
 [IRTF SpeX Imaging Reduction](https://github.com/leighfletcher/documentation/wiki/DRM-Reduction-of-SpeX-Data)
 
 [Subaru COMICS Imaging Reduction](https://github.com/leighfletcher/documentation/wiki/COMICS-Imaging-Reduction)
+
+# NEMESIS Resources
+
+[Installation of NEMESIS](https://github.com/leighfletcher/documentation/wiki/Installation-of-NEMESIS)
+
+[NEMESIS Q&A](https://github.com/leighfletcher/documentation/wiki/NEMESIS-Q&A)
+
