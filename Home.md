@@ -8,6 +8,8 @@ This is a collection of important documents for the planetary atmospheres team a
 
 [Books and Resources](https://github.com/leighfletcher/documentation/wiki/Books-and-Resources)
 
+[Guidlines for Student Reports](https://github.com/leighfletcher/documentation/wiki/Guidelines-for-Student-Reports)
+
 # Data Reduction Resources
 
 [IRTF SpeX Imaging Reduction](https://github.com/leighfletcher/documentation/wiki/DRM-Reduction-of-SpeX-Data)
