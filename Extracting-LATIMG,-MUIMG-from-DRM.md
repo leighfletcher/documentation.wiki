@@ -7,7 +7,9 @@ As it's currently implemented, there is no simple procedure for extracting 2D im
 3. Invoke the cylmap procedure from the menu in the normal way.  The 'test' version will stop in the middle of the program, and the IDL  variables latimg, lonimg, and muimg will be available for MANUAL  saving/manipulation as long as you remain stopped in the subroutine.  If you continue or run any other procedures, the variables will be lost.  DRM will not function as long as you remain stopped in the subroutine.
 
 `writefits,'latimg.fits.gz',latimg,header`
+
 `writefits,'lonimg.fits.gz',lonimg,header`
+
 `writefits,'muimg.fits.gz',muimg,header`
 
 4. When ready to move to another image and/or more DRM, use 'retall' to exit the routine without saving anything or '.continue' to finish the  clymap program normally (also losing the above variables).
