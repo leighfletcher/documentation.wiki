@@ -16,6 +16,8 @@ This is a collection of important documents for the planetary atmospheres team a
 
 [Subaru COMICS Imaging Reduction](https://github.com/leighfletcher/documentation/wiki/COMICS-Imaging-Reduction)
 
+[Extracting LATIMG, MUIMG from DRM](https://github.com/leighfletcher/documentation/wiki/Extracting-LATIMG,-MUIMG-from-DRM)
+
 # NEMESIS Resources
 
 [Installation of NEMESIS](https://github.com/leighfletcher/documentation/wiki/Installation-of-NEMESIS)
