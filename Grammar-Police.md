@@ -1,6 +1,6 @@
 # Hyphens:
-* Use a hyphen when a phrase (adjective-noun or noun-noun pair) is being used as a single adjective (e.g., large-scale, visible-light).  I.e., hyphenate compound adjectives.  The whole point of the rule is to give the reader a clear signal of where that first word belongs (i.e. not in the previous phrase).
-* Don’t use a hyphen when an adverb just defines an adjective as usual (e.g., well understood; typically warm, vertically propagating, mechanically driven, spatially resolved).  I.e., don't hyphenate adverb-adjective pairs.
+* **Compound adjectives:** Use a hyphen when a phrase (adjective-noun or noun-noun pair) is being used as a single adjective (e.g., large-scale, visible-light).  I.e., hyphenate compound adjectives.  The whole point of the rule is to give the reader a clear signal of where that first word belongs (i.e. not in the previous phrase).
+* **Adverb-adjective pairs:** Don’t use a hyphen when an adverb just defines an adjective as usual (e.g., well understood, rapidly evolving, typically warm, vertically propagating, mechanically driven, spatially resolved).  I.e., don't hyphenate adverb-adjective pairs.
 * Use a hyphen between numbers and units when they are being used as a single modifier (e.g., the 5-mbar level).
 
 # Commas:
