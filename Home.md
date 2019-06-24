@@ -8,7 +8,9 @@ This is a collection of important documents for the planetary atmospheres team a
 
 [Books and Resources](https://github.com/leighfletcher/documentation/wiki/Books-and-Resources)
 
-[Guidlines for Student Reports](https://github.com/leighfletcher/documentation/wiki/Guidelines-for-Student-Reports)
+[Guidelines for Student Reports](https://github.com/leighfletcher/documentation/wiki/Guidelines-for-Student-Reports)
+
+[Grammar Police](https://github.com/leighfletcher/documentation/wiki/Grammar-Police)
 
 # Data Reduction Resources
 
