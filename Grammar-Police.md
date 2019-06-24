@@ -12,9 +12,9 @@
 # Flotsam and Jetsam
 * 'biannual' is twice a year; 'biennial’ is every 2 years.
 
-* Cruellest, modelling, travelling – doubled consonants in British English but not American English.  Focussed (BE) and focused (AE) both acceptable.
+* Cruellest, modelling, travelling – **doubled consonants** in British English but not American English.  Focussed (BE) and focused (AE) both acceptable.
 
-* Split infinitives (“to better understand”, “to boldly go”) are now generally acceptable.
+* **Split infinitives** (“to better understand”, “to boldly go”) are now generally acceptable.
 
 * Disc is British, disk is American, but use disc for optical storage (compact discs) and disk for magnetic (hard disk).
 
