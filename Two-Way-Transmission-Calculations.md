@@ -25,3 +25,8 @@ For the reflecting atmosphere paths, `CIRSdrv_wave` will calculate the transmiss
 * Which scattering model to use:  `scloudwave11` is the one used in regular `NEMESIS` runs.
 * A surface temperature (not applicable to giant planets).
 
+## Notes
+
+*  The simple two-way transmission calculation ignores the multiple-scatteriing processes in which photons can bounce around multiple times before being absorbed (dependent on the single-scattering albedo).  Incoming photons would be attenuated with some of these photons providing a source function offsetting those lost.  The peak of this source function would be near tau_inbound = 1 and be distributed around it.  Outbound photons would originate from roughly tau_outbound = 1, modified by the strength of the source function.  The rigorous way to determine this would be to determine the contribution function, which is not trivial to calculate with scattered radiation.  Thus, consider the two-way transmission method to be near  the “top” of region from where UV photons originate.
+* Note that Raman scattering will allow photons to scatter to longer wavelengths where photons may be able to make it deeper. 
+* When using the REFLATM block described above, note that 'scatter' is not a recognised keyword, so although you specify the use of a cloud scattering subroutine (scloud11wave.f), it's not actually being used because we don't have 'scatter' in one of the 'atm' blocks!  So all with have is the extinction optical depth due to Rayleigh scattering, and no multiple scattering.
