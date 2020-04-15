@@ -4,13 +4,12 @@ The Data Reduction Manager is a widget-based, graphical user interface to the In
 
 The principle of narrow-band radiometric imaging is that each filter senses a different gaseous opacity, allowing us to determine some combination of temperature, composition, and aerosol opacity at the altitude probed by the filter.  An example of the filter locations compared to Cassini-derived spectra of Jupiter and Saturn is given below:
 
-![](https://github.com/leighfletcher/documentation/figures/blob/master/gasgiant_imaging.png)
+![](https://github.com/leighfletcher/documentation/blob/master/figures/gasgiant_imaging.png)
 
 Here is an example of Jupiter images reduced using DRM:
-![](https://github.com/leighfletcher/documentation/figures/blob/master/jupiter_imaging.png)
-
+![](https://github.com/leighfletcher/documentation/blob/master/figures/jupiter_imaging.png)
 ...and Saturn images:
-![](https://github.com/leighfletcher/documentation/figures/blob/master/saturn_imaging.png)
+![](https://github.com/leighfletcher/documentation/blob/master/figures/saturn_imaging.png)
 
 # Introducing DRM
 
@@ -28,7 +27,7 @@ Steps include:
 7. Calibrating the radiance (by scaling to be the same as spacecraft data).
 8. Stacking multiple filtered images to define a 'pseudo-spectrum' for retrievals of temperature and composition.
 
-![](https://github.com/leighfletcher/documentation/figures/blob/master/reduction_flow.png)
+![](https://github.com/leighfletcher/documentation/blob/master/figures/reduction_flow.png)
 
 DRM allows the user to go from raw astronomical images to fully calibrated cylindrical maps of the radiance from the planet.  Those radiance maps can then be used to derive atmospheric properties such as temperatures, clouds and gaseous composition of the planets.  Data reduction is the decoding of the raw data, the reduction in the original number of data elements and the formation of a calibrated image.
 
@@ -56,12 +55,12 @@ In file names, you may see the following single letters:
 
 When we coadd lots of files, the new filename includes the number of start file and the end file in the sequence, e.g. scfxxx-yyy.gz  where xxx was the first file, yyy was the second file.
 
-![](https://github.com/leighfletcher/documentation/figures/blob/master/fig1.png)
+![](https://github.com/leighfletcher/documentation/blob/master/figures/fig1.png)
 
 
 # Viewing Images for the first time:
 
-![](https://github.com/leighfletcher/documentation/figures/blob/master/drm_filewindow.png)
+![](https://github.com/leighfletcher/documentation/blob/master/figures/drm_filewindow.png)
 
 Start IDL by typing 'idl' on the command line.
 Start DRM by typing @drm_new at the idl prompt.
@@ -115,7 +114,7 @@ Once all images have been coadded, a fourier filter can be applied to smooth the
 
 # Geometrical Fitting:
 
-![](https://github.com/leighfletcher/documentation/figures/blob/master/drm_limbfit.png)
+![](https://github.com/leighfletcher/documentation/blob/master/figures/drm_limbfit.png)
 
 To assign latitudes, longitudes and emission angles to the data, we must fit the planetary limb and store the resulting geometry values in the header.   This should be done irrespective of whether geometry was assigned during the coaddition stages.
 
@@ -129,20 +128,20 @@ Additional Note:  The astronomical research community often uses these two terms
 
 Having successfully reduced the data, project the positive image into a cylindrical map ("cylmap") allowing for ease of visualisation and ready inter-comparison with other products.
 
-![](https://github.com/leighfletcher/documentation/figures/blob/master/drm_cmap.png)
+![](https://github.com/leighfletcher/documentation/blob/master/figures/drm_cmap.png)
 
 # Absolute Calibration:
 
 The final step in the processing of ground-based astronomical images is the assignment of realistic radiance values, as if the data were measured by an ideal detector above the atmosphere. Incorporating telluric correction, such "absolute" calibration is accomplished by dividing the image by that of a nearby source (one of the so-called standard stars whose flux (F) has been determined absolutely) and multiplying by the standard's known radiance (L)
 
-![](https://github.com/leighfletcher/documentation/figures/blob/master/drm_eq1.png)
+![](https://github.com/leighfletcher/documentation/blob/master/figures/drm_eq1.png)
 
 Instead of employing stars however, the absolute calibration employed here is accomplished by radiometrically scaling the data to values based on the zonally averaged radiances measured by Cassini/CIRS and/or Voyager/IRIS. For the respective datasets (i) and each spectral band (j), the in-band radiance (L_ij) may be calculated:
 
-![](https://github.com/leighfletcher/documentation/figures/blob/master/drm_eq2.png)
+![](https://github.com/leighfletcher/documentation/blob/master/figures/drm_eq2.png)
 
 where L_ij is the zonally averaged radiances and f_j is the relative flux as a function of wavenumber, v. In this way, the measurements are converted into absolute radiance units [ergs/(s sr cm2 cm-1)], and may be readily used for inter-comparison. 
 
 NOTE: Telluric correction accounts for the variable absorption due to Earth's atmosphere. Although the atmospheric water content can change significantly with time, the frequency dependence is assumed to be conserved. This remains valid despite the oscillating attenuation, as constant scale factors cancel out in the normalisation accomplished to obtain the relative fluxes.
 
-![](https://github.com/leighfletcher/documentation/figures/blob/master/drm_abscalib.png)
+![](https://github.com/leighfletcher/documentation/blob/master/figures/drm_abscalib.png)
