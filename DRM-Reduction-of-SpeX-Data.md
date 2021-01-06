@@ -42,6 +42,7 @@ This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using D
 * You will see the expression ' _x(i)==_x(i)/_x(0);/loop ' 
 * Always check if the *flat* file, that you use, is x(0).  It might have different then '0" number. (It depends on the order you get that *flat* file) If it is not '0', change the number '0' from the expression " _x(i)==_x(i)/_x(0);/loop " into the the number associated  with the *flat* filename (from the left). For example x(6) or x(4), etc..
 * Press 'OK'.
+* *Part of the problem is often coming up with contemporaneous flat-field files.  Trustworthy ones (taken in daylight) are often unavailable near opposition (only nighttime observing).*
 
 # 5. Despiking (All selected images)
 
@@ -57,6 +58,7 @@ This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using D
 * To make sure you co_add only 'good' images, press
 * 'Select' -> 'Select Updated' -> 'Browse' -> 'Browse All Selected".
 * If you see any bad image click on the filename in the  'Selections:' area. Bad file's name will disappear from the list. 
+* Another criterion for selecting images to coadd is the printout of the Sobel criterion, a measure of image sharpness, whenever images are browsed.   But one’s eye is always the ultimate judge.  
 * If you can't see the all *a* files from the 'Browse All Selected' step, open and check double clicking on the file's name in 'Files:' area.
 * Before co_adding, make sure in "selections:' area you see only *a* files.
 * You need to make the 'bad pixel mask ' file primary file.
