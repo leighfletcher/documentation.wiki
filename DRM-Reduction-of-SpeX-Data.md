@@ -33,6 +33,8 @@ This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using D
 
 # 4. Dividing by the Flat
 
+**For students: quick-look results to track the locations of features can skip this step.**
+
 * The *flat* files are in '/data/nemesis/spex2/calib' directory.
 * Use the most recent *flat* file for all different blocks of images, or test a range of different potential flats for that particular filter.
 * If you didn't get the *flat* file yet, press 'Get' button to get it now. 
@@ -53,6 +55,8 @@ This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using D
 
 # 6. Preparing to Coadd
 
+**For students:  application of the bad-pixel mask can sometimes be confusing.  For quick-look results, you can skip this step and go to step 7.**
+
 * The 'bad pixel mask ' file is in  '/data/nemesis/spex2/calib'  directory. If you didn't get it yet, get it now.  Choose the most recent for that particular wavelength, or test with a variety of files if you don’t get decent results.
 * To make sure you co_add only 'good' images, press
 * 'Select' -> 'Select Updated' -> 'Browse' -> 'Browse All Selected".
@@ -72,7 +76,7 @@ This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using D
 
 * Press 'Program'-> 'Coadd without bad pixel' -> 'OK'
 * 'Settings' will appear. 
-* Say ‘Yes’ to ‘Use Primary as Bad Pixel Mask.’  If no bad-pixel mask has been selected, then no need to click this.
+* Say ‘Yes’ to ‘Use Primary as Bad Pixel Mask.’  If no bad-pixel mask has been selected in step 6, then no need to click this.
 * Say 'No' to  'Use -OLDRA and -OLDDEC for initial offsets'. 
 * ( 'Astro Correlate' is OK for 'Choose Alignment Method'.)
 * Press 'Done'. 
@@ -107,8 +111,6 @@ OR
 
 # 11. Geometry
 
-* (Remember, don't Save the image after the "Geometry step.
-* You will SAVE it after performing the next ('header') step.)
 * On the image menu bar choose 
 * 'Program' -> Geometry ->'Fit Limb' . 
 * The 'Geometry Buttons' will appear. To fit it properly use the buttons: arrows (<-, ->), 'Limb Bigger',  'Limb Smaller', Change the 'CCW' from '0.00000' to 1.80000' and  change the 'Plate Scale' to '0.115696' using the 'Limb Smaller', 'Limb Bigger' buttons.
@@ -127,6 +129,6 @@ OR
 * From 'Choose a resolution:' option, select '2x - 1.0 degree res.'
 * From 'Choose an output option:' select 'Cylmap and mu and mu0' on 
 * Press 'Done'.
-* (Don't Save this step using 'Save as')
-* To save this step you need to press the 'File' ->'Save Cylmap' (on the bottom of the image).
+* To save this step you need to press the 'File' ->'Save Cylmap' (on the bottom of the image).  Don't Save this step using 'Save as'
 
+**You now have a geometry-fitted and cylindrically mapped version of the data for further processing.**
