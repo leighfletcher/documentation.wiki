@@ -3,12 +3,11 @@ This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using D
 
 # 1. Getting the files
 
-* Type 'idl drm' on the command line, Data Reduction Manager (DRM) will appear. 
-* Note that you can use the drm_new code instead, which is a beta version that has sliders on the bottom and top to allow you to adjust the brightness of the image.
-
+* Type 'idl drm_new' on the command line, Data Reduction Manager (DRM) will appear. 
+* Note that `drm_new` code is a beta version that has sliders on the bottom and top to allow you to adjust the brightness of the image.
 * Choose 'Get Files' to type the path to open the required directory.
 * E.g., /data/nemesis/GBdata/spex2/[date]/rawimg/[wavelength]/jupiter)
-(in place of [date], you will see the year, month and the day of data,for example: 09sep2,09aug; in place of [wavelength] you will see 2.23, 2.12,1,64 etc. 
+(in place of [date], you will see the year, month and the day of data, for example: 09sep2,09aug; in place of [wavelength] you will see 2.23, 2.12,1,64 etc. 
 * working filenames start with 'w'-working and include: 
 * jup, numbers,'a', or 'b'-background,.fits, and .gz).
 * "Select Working File' will appear.
@@ -28,7 +27,7 @@ This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using D
 * If 'Files' from the left has only 'w' files you need to choose 'Select' then 'Select All'.
 * If 'Files' from the left has also other file blocks that you currently don’t need, click the first needed file, choose "Select", then "Block'. (If you click other than the first *a* file, the 'abab' order might be changed).
 * Now you can deselect unneeded files from the 'Selection list' by clicking on the filenames.
-* Press the 'Edit'-> 'Expression'-> "ABAB Format subtraction-> OK
+* Press the 'Edit'-> 'Expression'-> "ABAB Format subtraction"-> OK
 * Press 'Select' -> 'Select Updated". 
 * In the 'Selections' area you will see only *a* files.
 
@@ -73,12 +72,13 @@ This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using D
 
 * Press 'Program'-> 'Coadd without bad pixel' -> 'OK'
 * 'Settings' will appear. 
-* Say ‘Yes’ to ‘Use Primary as Bad Pixel Mask.’
+* Say ‘Yes’ to ‘Use Primary as Bad Pixel Mask.’  If no bad-pixel mask has been selected, then no need to click this.
 * Say 'No' to  'Use -OLDRA and -OLDDEC for initial offsets'. 
 * ( 'Astro Correlate' is OK for 'Choose Alignment Method'.)
 * Press 'Done'. 
+* Sometimes the resulting coadd will appear negative.  If this is the case, go to Edit -> Expression and type "-_a(0" and hit enter, it should be flipped to be positive.
 * Save the coadded image in the same directory.
-* The new filename will start with 'jcf' which stands for jupiter_coadded_fitlimb,after 'jcf' will be the  first filename's numbers from the data set and the the last filename's numbers from the data set, with the extention 'gz'. For example:
+* The new filename will start with 'jcf' which stands for jupiter_coadded_fitlimb, after 'jcf' will be the  first filename's numbers from the data set and the the last filename's numbers from the data set, with the extention 'gz'. For example:
 * For the files (wjup0012.gz, wjup0013.gz, wjup0014.gz), the coadded file name will be 'jcf012014.gz'
 
 # 8. Image Scaling
