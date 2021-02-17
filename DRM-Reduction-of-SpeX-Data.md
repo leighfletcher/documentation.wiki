@@ -101,11 +101,6 @@ This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using D
 # 10. Rotation
 
 * On the image menu bar select 'Edit'->Flip  and Save this step.
-
-OR
-
-* Instead of 'Flip' you may use 'Edit'->'Expression'.
-* Below the 'Press enter an expression:' (inside the input field,) type 'rotate(a,7)and press 'OK'.  (If the input field is not empty, erase all inside).
 * You will see the image got rotated.
 * SAVE your work with 'Save as' to overwrite the file.
 
