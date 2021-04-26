@@ -10,7 +10,10 @@ One of the key skills being developed in an undergraduate or graduate degree is 
 
 * Structure:  There's no need to stick to a rigid separation of methods/results/discussion.  A common mistake is presenting the results and then discussing their meaning later (by which time the reader has forgotten), so try to keep these together - it'll help the narrative flow.  So if you had three tasks, explain the common methodology first, then explain the method/results/discussion for task 1, then task 2, etc., with a final discussion section to pull together common threads from the tasks.
 
-* Figures:  Make sure that figures are referred to in the main text, so that the reader knows when they should be looking at a particular chart, table, or diagram.  Ensure that the caption contains sufficient information to explain what the reader is seeing, and contains either a source (Author et al, yyyy) or a web URL for the origin.  Ensure figures have a sufficient size to be useful.
+* Figures:  Make sure that figures are referred to in the main text, so that the reader knows when they should be looking at a particular chart, table, or diagram.  Your axes should be labelled, the font should be large enough to be readable, and the plot should have a title. 
+ If there are multiple sub-panels, level them (a), (b), (c) etc. to refer to theme in the text.  Ensure figures have a sufficient size to be useful and readable.
+
+* Figure/Table captions:  Ensure that the caption contains sufficient information to explain what the reader is seeing, and contains either a source (Author et al, yyyy) or a web URL for the origin - don't skimp on the caption, as the busy reader will often look at those first to get a general overview. 
 
 * References:  Avoid references to ‘NASA’, ‘ESA’, ‘Met Office’, etc. – if the information came from a weblink without a distinct author/year, use a footnote to provide the url instead.  If the information came from a primary source, use the ‘Author et al., (yyyy)’ Harvard format and include in your bibliography.  We don't tend to see many direct quotes from previous studies in research papers, but sometimes they're useful to make a point in your narrative.  And if you are going to use Wikipedia, try to track down the original sources!
 
@@ -24,7 +27,7 @@ One of the key skills being developed in an undergraduate or graduate degree is 
 
 * Keep to the point:  Don’t be tempted to go off topic or to introduce information that isn’t relevant to the central theme of the project – this can just lead to confusion and dilutes your take-home messages.
 
-* Proof-read:  Read it over and over again, even out loud, to make sure that the sentences flow together and make the points you’re intending.
+* Proof-read:  Read it over and over again, even out loud, to make sure that the sentences flow together and make the points you’re intending.  It helps to reserve the final 24 hours before submission to do this sort of final read-through, to ensure it all hangs together and there are no silly typos.
 
 * Equations:  Make sure that you define every single one of the parameters in an equation, and it helps to explain in words what the equation is showing (e.g., as I increase this, I'd expect a decrease in that...).  Number your equations for cross-referencing.
 
