@@ -2,7 +2,7 @@ One of the key skills being developed in an undergraduate or graduate degree is 
  
 * Three Ts:  Tell them what you’re going to tell them; tell them; then tell them what you’ve told them.  Repetition of key points helps to reinforce them.  You’re telling a story.
 
-* Central Theme:  Use the introduction to define a central question or thesis that your review will address, and keep referring back to this in each Section and in the Conclusion.  That way, the reader will understand how each particular section fits into the wider review.
+* Introduce a Central Theme:  Use the introduction to define a central question or thesis that your review will address, and keep referring back to this in each Section and in the Conclusion.  That way, the reader will understand how each particular section fits into the wider study.  It's sometimes helpful to set up a theory/idea/concept that you're seeking to test with your work, whether to confirm or refute, and then to refer back to that in the conclusions (and maybe also the abstract).
 
 * Summarise sections:  At the end of a section, before moving on, try to include a few sentences/statements to say where we are in the review – what is the take-home message of the previous section, and what are we going to look at next?  This helps to avoid abrupt transitions between sections.
 
