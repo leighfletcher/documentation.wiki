@@ -12,7 +12,7 @@ One of the key skills being developed in an undergraduate or graduate degree is 
 
 * Figures:  Make sure that figures are referred to in the main text, so that the reader knows when they should be looking at a particular chart, table, or diagram.  Ensure that the caption contains sufficient information to explain what the reader is seeing, and contains either a source (Author et al, yyyy) or a web URL for the origin.  Ensure figures have a sufficient size to be useful.
 
-* References:  Avoid references to ‘NASA’, ‘ESA’, ‘Met Office’, etc. – if the information came from a weblink without a distinct author/year, use a footnote to provide the url instead.  If the information came from a primary source, use the ‘Author et al., (yyyy)’ Harvard format and include in your bibliography.  We don't tend to see many direct quotes from previous studies in research papers, but sometimes they're useful to make a point in your narrative.
+* References:  Avoid references to ‘NASA’, ‘ESA’, ‘Met Office’, etc. – if the information came from a weblink without a distinct author/year, use a footnote to provide the url instead.  If the information came from a primary source, use the ‘Author et al., (yyyy)’ Harvard format and include in your bibliography.  We don't tend to see many direct quotes from previous studies in research papers, but sometimes they're useful to make a point in your narrative.  And if you are going to use Wikipedia, try to track down the original sources!
 
 * Text boxes:  Sometimes definitions or brief digressions are required in a review, so make use of text boxes (placed in the document like figures and referred to in the main text) rather than breaking up the flow of the report.
 
