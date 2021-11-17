@@ -8,52 +8,7 @@ Also see the manuals located in radtrancode/manuals.
 
 In 2016 the NEMESIS software project moved from version control under SVN to version control under GIT.  As a new user, you may find that the code is already available to you, but these instructions are recorded here for any authorised users of the code.  
 
-If you are an experienced NEMESIS user, follow the GITHUB instructions.  Otherwise, see below to simply copy across from our central repository and install.
-
-## GITHUB Repository
-
-https://gitlab.physics.ox.ac.uk/planetary/radtrancode 
-
-This project is the development area for the Radtrans and Nemesis codes for radiative transfer calculations and retrievals, written in Oxford. If you are new to the system and want to check out the radtrancode repository onto your local system, please do the following steps:
-
-First create a ‘key pair’ on your system:
-
-To do this (Linux or OSX) type:
-`ssh-keygen –t rsa`
-
-It will default to writing to `~/.ssh/id_rsa`. If a key already exists it will ask if you want to overwrite this or make a new key pair somewhere else. It will then ask you for a passphrase. Please enter one to make the system more secure. The public part of the key is written (default) to `~/.ssh/id_rsa.pub`
-
-Now log on to the physics gitlab system at https://gitlab.physics.ox.ac.uk (you’ll need to have authorised access via Oxford to do this). 
-
-Click on the icon at top right to access ‘profile settings’. Go to ‘SSH keys’. Copy and paste the contents of to `~/.ssh/id_rsa.pub` into the box, give the key a title such as ‘Key on oxpln20’ and then click ‘add key’.
-
-Download and initial setup:
-* Now, on your system go to the directory where you want to put the radtrancode git repository (it is advised that you do this on your homespace), then type
-* `git clone git@gitlab.physics.ox.ac.uk:planetary/radtrancode.git`
-* You should now have the current git repository in your safe directory.
-* Now on your system type the command: 
-* `git config --global --list`
-* If you don’t see something like:
-* `user.name=User Name` {obviously your name here}
-* `user.email=user@le.ac.uk` {obviously your email address here}
-* then you should add them before checking anything in or out. To do this type:
-* `git config --global user.name “User Name" `
-* `git config --global user.email “user@le.ac.uk“`
-* Also, if you want to change the default git editor from “vi” or “vim” type something like: 
-* `git config --global core.editor “nano"`
-* Finally, if you want the system to give you colour-coded git status messages (which do look quite pretty) type:
-* `git config --global color.ui "auto"`
-
-To update your copy with the latest version on github the command is:
-
-`git pull origin` (updates the default branch master)
-
-This has to be executed within the radtrancode directory.
-
-To check in your updates to github you type 
-`git push origin`
-
-If you are a git 'master' you can push your copy of the master branch onto the repository. If you are a 'developer' you can only push branches with a different name. I can then choose to merge them with the master branch from within github.  Note that if you get weird arcane error messages when you try to 'push' it's probably because the repository has since changed and you need to type 'git pull origin' first to make sure everything is in sync.
+To get started, you need to `git clone https://github.com/nemesiscode/radtrancode.git` and follow the [instructions here](https://github.com/nemesiscode/radtrancode).  On Leicester systems, we recommend compiling with `ifort`
 
 # Directory Structure
 
@@ -72,76 +27,6 @@ The directories are:
 * `manuals/` The Radtrans and Nemesis manuals.
 
 * `FOVgreg/` Library of routines for defining MCS Field of View. Only needs compiling if you're going to run NemesisMCS or GenerateMCSspx.
-
- 
-# Compiling the Code
-Note that you only need to follow these instructions if you will be using the NEMESIS code.
-
-Full instructions for compiling the code yourself can be found here: `radtrancode/AACOMPILE.txt`
-
-On Leicester’s ALICE and SPECTRE systems, I’ve found that compilation with gfortran (rather than intel) gives the best results.  
-
-If you haven’t got access to GITHUB, then copy the code into your home directory first:
-`cp -R /data/nemesis/radtrancode ~/`
-
-The following should all be set up by the .bashrc file, and assumes that you have all the code in `$HOME/radtrancode`
-
-`module load gcc `
-
-`export RADSRC=$HOME/radtrancode/radtran`
-
-`export SVN_EDITOR="nano"`
-
-`export FCOMP="gfortran"`
-
-`export STATIC_FLAG=""`
-
-`export FCFLAGS1=""`
-
-`export FCFLAGS1_FOVGREG="-ffree-form"`
-
-`export FCFLAGS1="-g -fcheck=all -mcmodel=medium"`
-
-`export CC='gcc'`
-
-
-`export BIN=$HOME/bin/gfort`
-
-`export OBJ=$HOME/obj/gfort`
-
-`export LIB=$HOME/lib/gfort`
-
-For the latter three directories, make sure that you have set up the directories in advance, 
-e.g. `mkdir bin`
-e.g. `mkdir bin/gfort`
-
-There’s a particular variable called ISYS which sets record lengths for different flavours of Linux systems.  This is set in `$RADSRC/rtm_util/isys.f`, and need to be set to ISYS=4 for gfortran.
-
-The code will look in the directory defined by `radtrancode/radtran/rtm_util/datarchive.f `
-for the a whole load of reference files during a run. Hence, you need to update 
-`datarchive.f` to point to the right place before compiling.  Look for the ‘tname’ variable and point it to your own copy of raddata.
-
-To compile the whole code you need to follow the procedure:
-* change directory to FOVgreg/ and type 'make lib'
-* change directory to frecipes/ and type 'make lib'
-* change directory to radtran/makefiles/ and type './makeradtranlib'
-* change directory to nemesis/ and type 'make lib'
-* change directory to radtran/makefiles/ and type './makeradtranbin'
-* change directory to nemesis/ and type 'make bin'
-
-Note 1: if you're not doing MCS calculations you can skip step 1.
-
-Note 2: if you've already compiled the Fortran recipes library, you can
-        skip step 2.
-
-For additional debugging on MacOSX with gfortran try:
-
-`setenv FCFLAGS1 "-O -finit-local-zero -m64 -fcheck=bounds -fcheck=mem -fbacktrace -Wconversion -mcmodel=medium"`
-
-`setenv FCFLAGS1_FOVGREG "-O -ffree-form -finit-local-zero -m64 -fcheck=bounds -fcheck=mem -fbacktrace -Wconversion -mcmodel=medium"`
-
-To find out whether you’re pointed at the correct version of NEMESIS, type:
-	`> which Nemesis`
 
 # Template Files for NEMESIS
 
