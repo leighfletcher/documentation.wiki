@@ -5,6 +5,8 @@ Leicester’s planetary atmospheres team is part of the Planetary Science Group,
 You’ll be working under Linux on the high performance computing facilities at Leicester, known as ALICE (for staff and PhD students) or SPECTRE (for undergraduates).  Help and assistance on these systems can be sought from the research group to start with, or by emailing rcs.support@le.ac.uk.  Your username will be used to provide you access to the research groups file system as soon as you arrive. 
  
 It is likely that you will be working with data from observatories and spacecraft using IDL (Interactive Data Language).  IDL is used for both reduction of data and for interpretation of the results, and can be started from the command line by typing ‘idl’ (once licensing has been sorted out). 
+
+Alternatively, you may be working with data reduction via Python.  We offer both `JupyterHub` via https://spectre15.rcs.le.ac.uk for Leicester locals, or you can install your own version of Python 3 (we recommend Anaconda).
  
 More advanced users will also be using the FORTRAN-based NEMESIS code (Non-Linear Optimal Estimator for Multi-Variate Spectral Analysis).   NEMESIS was developed at the University of Oxford by Professor Patrick Irwin and colleagues, and is now used across the world to model, fit and interpret planetary spectroscopy, from solar system planets to exoplanets and brown dwarfs.  You will sometimes see this referred to as Radtrans, which is the underlying spectral simulation model, the ‘engine’ of NEMESIS.
  
@@ -50,8 +52,6 @@ If you followed the instructions above, then the following entries should be in 
 `export IDL_PATH=$IDL_PATH:+/data/nemesis/idl`
  
 If these are in place but you still have problems starting IDL, talk to Dr. Fletcher about getting your license up and running.
- 
-Note that the group is slowly and painfully adapting to use PYTHON, which is free and requires no complicated licenses.  However there are thousands of ‘heritage codes’ in IDL that may not work under python, which may cause headaches when debugging.  If you’d prefer to use Python for this work, please go ahead but be aware that support from the rest of the team will be rather limited.
 
 A repository of useful IDL codes can be found here:
 
