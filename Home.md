@@ -6,6 +6,8 @@ This is a collection of important documents for the planetary atmospheres team a
 
 [Introduction to the Data Reduction Manager](https://github.com/leighfletcher/documentation/wiki/Introduction-to-the-Data-Reduction-Manager)
 
+[DRM Reduction of Mid IR Data](https://github.com/leighfletcher/documentation/wiki/DRM-Reduction-of-Mid-IR-Data)
+
 [Books and Resources](https://github.com/leighfletcher/documentation/wiki/Books-and-Resources)
 
 [Guidelines for Student Reports](https://github.com/leighfletcher/documentation/wiki/Guidelines-for-Student-Reports)
