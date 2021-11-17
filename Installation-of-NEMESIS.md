@@ -6,6 +6,8 @@ NEMESIS is the name of our suite of radiative transfer and spectral inversion so
 
 Also see the manuals located in radtrancode/manuals.
 
+The NEMESIS and RADTRAN manuals are somewhat dense and detailed. Hence, new users may wish to look at [NEMESIS4Newbies.pdf](https://nemesiscode.github.io/pdf/NEMESIS4Newbies.pdf) to better understand how to use the software.
+
 In 2016 the NEMESIS software project moved from version control under SVN to version control under GIT.  As a new user, you may find that the code is already available to you, but these instructions are recorded here for any authorised users of the code.  
 
 To get started, you need to `git clone https://github.com/nemesiscode/radtrancode.git` and follow the [instructions here](https://github.com/nemesiscode/radtrancode).  On Leicester systems, we recommend compiling with `ifort`
