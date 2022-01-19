@@ -1,4 +1,4 @@
-This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using DRM.  
+This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using DRM.  Data may have already been substantially processes, so that there is no need to do the ABAB subtraction, the flat and dark corrections, and the despiking.  If you find a file of the form `jc****.gz`, then this is ready for the cylindrical mapping step 11.  If only raw data `w****.gz` files are present, then proceed with steps 1-10.
 
 
 # 1. Getting the files
