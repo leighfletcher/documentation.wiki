@@ -21,7 +21,7 @@ This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using D
 * 'DRM' will open the block of working filenames in the 'Files:' area.(On the left).
 * You can also bring to this area the files you needed for 'division by flat' and 'co-adding' steps. (Filenames include:'flat' or 'badpixelmask'. Get their path names from step 4 or 6).
 
-# 3.'ABAB" subtraction
+# 3.'ABAB' subtraction
 
 * Press the 'Select' button.
 * If 'Files' from the left has only 'w' files you need to choose 'Select' then 'Select All'.
@@ -35,7 +35,7 @@ This guide will explain how to reduce SpeX GuideDog (i.e., imaging) data using D
 
 **For students: quick-look results to track the locations of features can skip this step.**
 
-* The *flat* files are in '/data/nemesis/spex2/calib' directory.
+* The *flat* files are in `/data/nemesis/spex2/calib` directory, or more recent versions might be found in `/date/images/wavelength/sky` directory for the same date as your observations.
 * Use the most recent *flat* file for all different blocks of images, or test a range of different potential flats for that particular filter.
 * If you didn't get the *flat* file yet, press 'Get' button to get it now. 
 * Make sure you have only working *a* files in the 'Selection area'.
