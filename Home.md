@@ -14,6 +14,10 @@ This is a collection of important documents for the planetary atmospheres team a
 
 [Guidelines for Student Presentations](https://github.com/leighfletcher/documentation/wiki/Guidelines-for-Student-Presentations)
 
+[Guidelines for Student Electronic Logbooks](https://github.com/leighfletcher/documentation/wiki/Guidelines-for-Student-Electronic-Logbooks)
+
+
+
 [Grammar Police](https://github.com/leighfletcher/documentation/wiki/Grammar-Police)
 
 # Data Reduction Resources
