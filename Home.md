@@ -16,7 +16,7 @@ This is a collection of important documents for the planetary atmospheres team a
 
 [Guidelines for Student Electronic Logbooks](https://github.com/leighfletcher/documentation/wiki/Guidelines-for-Student-Electronic-Logbooks)
 
-
+[Guidelines for Student Posters](https://github.com/leighfletcher/documentation/wiki/Guidelines-for-Student-Posters)
 
 [Grammar Police](https://github.com/leighfletcher/documentation/wiki/Grammar-Police)
 
